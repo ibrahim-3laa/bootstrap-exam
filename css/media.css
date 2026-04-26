@@ -1,0 +1,160 @@
+@media screen and (max-width: 1270px) {
+
+    .navbar ul, 
+    .navbar .button {
+        display: none;
+    }
+    .navbar {
+        width: 95%;
+        justify-content: center;
+        height: auto;
+        padding: 10px 0;
+        top: 10px;
+    }
+
+    .section1 {
+        height: auto;
+        min-height: auto;
+        padding-top: 100px;
+        padding-bottom: 50px;
+    }
+    .section1 .container .item1, 
+    .section1 .container .item2 {
+        position: static;
+        width: 100%;
+        text-align: center;
+        margin: 20px 0;
+    }
+    
+    .section1 .container .trend {
+        position: relative;
+        width: fit-content;
+        margin: 0 auto 15px auto;
+        transform: rotate(0deg);
+    }
+    .section1 .container .item2 .featured span {
+        position: absolute;
+        right: 50%;
+        transform: translateX(50%) rotate(0deg);
+        top: -15px;
+        z-index: 100;
+    }
+    .section1 .container .item1 h1 {
+        font-size: clamp(30px, 8vw, 45px);
+    }
+    .section1 .container .item2 .img {
+        width: 90%;
+        max-width: 500px;
+        margin: 0 auto;
+    }
+}
+
+
+@media screen and (min-width: 992px) {
+    
+    .section2 .container .fdiv {
+  width: 65%;
+}
+
+    .section2 .container .sdiv {
+  width: 32%;
+    }
+    .section2 .container {
+  width: 85%;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+
+  justify-content: space-between;
+}
+
+    
+.sec5 .cols {
+    display: flex;
+    justify-content:space-between;
+}
+    .sec5 .col1  {
+    width: 30%;
+}
+    .sec5 .col2  {
+    width: 30%;
+}
+    .sec5 .col3  {
+    width: 30%;
+}
+   .sec4 .box-sec4 {
+    display: flex;
+    justify-content: center;
+}
+
+    .sec4 .left {
+    width: 50%;
+    margin-top: 60px;
+}
+    
+.sec4 .right {
+    width: 50%;
+     margin-left: 50px;
+    margin-top: 60px;
+}
+}
+
+@media screen and (min-width: 1200px) {
+    
+    .section2 .container .fdiv {
+  width: 65%;
+}
+    .section2 .container .sdiv {
+  width: 32%;
+    }
+    .section2 .container {
+  width: 85%;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+
+  justify-content: space-between;
+}
+    
+.sec5 .cols {
+    display: flex;
+    justify-content:space-between;
+}
+    .sec5 .col1  {
+    width: 30%;
+}
+    .sec5 .col2  {
+    width: 30%;
+}
+    .sec5 .col3  {
+    width: 30%;
+}
+    .section3 .container .person1{
+        width: 30%;
+    }
+    .section3 .container .person2{
+        width: 30%;
+    }
+    .section3 .container .person3{
+        width: 30%;
+    }
+    .sec4 .box-sec4 {
+    display: flex;
+    justify-content: center;
+}
+
+    .sec4 .left {
+    width: 50%;
+    margin-top: 60px;
+}
+    
+.sec4 .right {
+    width: 50%;
+     margin-left: 50px;
+    margin-top: 60px;
+}
+}
+
+@media screen and (min-width: 1400px) {
+    
+}
